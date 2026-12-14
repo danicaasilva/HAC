@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.python-version
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# PyTest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (keep structure but ignore actual data files)
+data/raw/
+data/processed/
+
+# Model checkpoints
+models/
+checkpoint/
+
+# Logs
+logs/
+*.log
+
+# Experiment results
+results/
+
+# MLflow
+mlruns/
+
+# Configuration that shouldn't be committed
+config/local/
+*.local.json
+.env.local
+*.secrets
+
+# Notebooks output
+outputs/
+*.pdf
+*.html
+*.png
+*.jpg
+*.gif
